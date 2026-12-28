@@ -1,0 +1,19 @@
+# Raw and cleaned data
+data/
+*.csv
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.vscode/
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+~$*
