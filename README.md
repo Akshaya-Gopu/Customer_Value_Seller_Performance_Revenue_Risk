@@ -26,7 +26,7 @@ The objective is to transform raw e-commerce data into meaningful business insig
 
 ![Seller Performance & Risk](PowerBI/Screenshots/03_Seller_Performance_and_Risk.png)
 
-**Power BI Dashboard:** [Open the Power BI dashboard](PowerBI/Olist_Seller_Performance_Dashboard.pbix)
+**Power BI Dashboard:** [Open to Download](PowerBI/Olist_Seller_Performance_Dashboard.pbix)
 
 ## Key Business Insights
 
